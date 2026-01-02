@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Pong.vcxproj" Id="abbdccdd-f4a1-4d62-8981-c6792bac8161" />
+</Solution>
